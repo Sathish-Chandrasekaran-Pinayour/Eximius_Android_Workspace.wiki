@@ -28,7 +28,8 @@ It is a simplified version of android-x86 patch : https://sourceforge.net/p/andr
 Currently mesa3d vc4 build is supporting only following formats.
 - RGB 565, Alpha 0, Depth 24 or 0, Stencil 8 or 0
 - RGB 888, Alpha 8, Depth 24 or 0, Stencil 8 or 0
-- Hence, apply the following patch under frameworks/base, to modify default EGL config.
+
+Hence, apply the following patch under frameworks/base, to modify default EGL config.
 ```
 opengl/java/android/opengl/GLSurfaceView.java
 @@ line 995 @@ public class GLSurfaceView extends SurfaceView implements SurfaceHolder.Callback
