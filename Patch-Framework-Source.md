@@ -1,3 +1,5 @@
+#### Note that all these patches are already added into the github source
+
 ## 1. Use HAL_PIXEL_FORMAT_BGRA_8888
 Currently mesa3d vc4 (OpenGL library) build is supporting only HAL_PIXEL_FORMAT_BGRA_8888.
 Hence, apply the following patch under frameworks/native.
