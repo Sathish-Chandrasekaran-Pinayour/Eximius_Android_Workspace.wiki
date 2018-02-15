@@ -27,8 +27,12 @@ $ git add <file_name> --> Use git add . to add all the changes
 $ git commit --> Brief description of the issue, root-cause and fix.
 $ git push -u origin <branch_name> --> Will ask Github credentials and push the changes to remote branch. Don't push directly to master branch!
 
+```
+
 #### 4. Creating a Pull Request in GitHub
 ```
 1. Go to the Github console and create a pull request from the branch you created.
 2. Add your team members as reviewers.
 3. Once it is reviewed, the changes can be merged from the branch to master. DO NOT DELETE the branch once the changes are merged to master. The GitHub Repository Owner (Sathish) will monitor the branches and take a call.
+
+```
