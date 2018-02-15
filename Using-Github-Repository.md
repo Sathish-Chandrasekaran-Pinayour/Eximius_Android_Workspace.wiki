@@ -36,3 +36,9 @@ $ git push -u origin <branch_name> --> Will ask Github credentials and push the 
 3. Once it is reviewed, the changes can be merged from the branch to master. DO NOT DELETE the branch once the changes are merged to master. The GitHub Repository Owner (Sathish) will monitor the branches and take a call.
 
 ```
+
+#### 5. Questions
+```
+https://github.com/Sathish-Chandrasekaran-Pinayour/Eximius_Android_Training_Batch1/wiki/Questions
+
+```
