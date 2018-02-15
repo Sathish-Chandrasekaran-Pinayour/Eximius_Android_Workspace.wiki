@@ -22,8 +22,6 @@ opengl/libs/EGL/eglApi.cpp
          } else {
 
 ```
-It is a simplified version of android-x86 patch : https://sourceforge.net/p/android-x86/frameworks_native/ci/ea788ff0c6ca445fc8e7f634cd19ec9bca738830
-
 ## 2. Enable GLSurfaceView
 Currently mesa3d vc4 build is supporting only following formats.
 - RGB 565, Alpha 0, Depth 24 or 0, Stencil 8 or 0
